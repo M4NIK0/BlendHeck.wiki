@@ -43,3 +43,13 @@ Disabled by default, enable this if you want to automatically save the beatmap d
 ## Convert To Unity Coordinates
 
 Enabled by default, disabling this will result in future exports to export raw data from Blender coordinates system, keep it enabled if you need something simple to work with.
+
+# Paths
+
+This panel will your selected objects path data, if any.
+
+# Map Data
+
+This panel will display your loaded beatmap [point definitions](https://heck.aeroluna.dev/animation/tracks-and-points/?h=pointdef#point-definitions) and allow you to preview, edit or remove them.
+
+**PLEASE NOTE YOU ONLY CAN REMOVE THIS DATA FOR NOW, I AM WORKING ON THE PREVIEW AND EDITION**
