@@ -19,6 +19,8 @@ This panel concentrates all the main features you will find in the add-on, such 
 
 This button will add a path data to all selected objects, defaulting their values to "Custom/Curve" which can be changed later.
 
-## Export All Paths
+## Export Selected/All Paths
 
-This button will export all paths to internally loaded beatmap as [point definitions](https://heck.aeroluna.dev/animation/tracks-and-points/?h=pointdef#point-definitions)
+This button will export all paths to internally loaded beatmap as [point definitions](https://heck.aeroluna.dev/animation/tracks-and-points/?h=pointdef#point-definitions) (it **does not save** the data to the map, so consider saving yourself)
+
+## Export Selec
