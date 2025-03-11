@@ -12,7 +12,10 @@ Keyframes paths uses Blender's key animation system.
 
 ## Keyframes path panel
 
-Let's admit this config for your object
+Take this keyframe animation:
+![path](https://github.com/user-attachments/assets/b351bd1e-6db3-41ae-b981-0ce49905fdd0)
+
+
 
 ## TL;DR - Creating keyframe path data
 
