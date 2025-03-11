@@ -47,8 +47,32 @@ To create keyframe path data:
 
 ![keyframe set example](https://github.com/user-attachments/assets/553e0f04-1448-4ee0-930d-ec0f37dc040e)
 
-# Custom/Curves
+# Curve/Custom
 
-Custom/Curves are made for specific and non-keyframe paths like Bézier curves:
+Curve/Custom are made for specific and non-keyframe paths like Bézier curves, it samples a few points on the curve to create a point definition for your beatmap.
 
-![curve](https://github.com/user-attachments/assets/04428f99-aed2-4150-890a-a486d0f8ac3e)
+![curve](https://github.com/user-attachments/assets/e8f970c6-1979-45ec-8a36-e3f9e5f7d4ff)
+
+## Curve/Custom path panel
+
+![image](https://github.com/user-attachments/assets/7109a225-d5ce-4aed-b41b-6bd970fa5fb3)
+
+### Path Type
+
+Set the path type (currently Curve/Custom if you are reading this)
+
+### Export
+
+Enabled by default, disable it if you don't want to export the given path to the beatmap.
+
+### Export Position/Rotation/Scale
+
+Enabled by default, lets you select which property to export/sample from your animation.
+
+### Steps
+
+Amount of samples between start and end frame (avoid setting this value too high as it could cause errors because of how Blender works).
+
+### Start/End Frame
+
+Range of frames from which samples are exported.
