@@ -11,3 +11,14 @@ You will see some panels at this place:
 
 ![image](https://github.com/user-attachments/assets/2bf2288d-fbe7-4e28-9e7a-fa9a911ef8ea)
 
+# Main panel
+
+This panel concentrates all the main features you will find in the add-on, such as adding path data to an object, opening a map file and saving your data to the file.
+
+## Add Path Data
+
+This button will add a path data to all selected objects, defaulting their values to "Custom/Curve" which can be changed later.
+
+## Export All Paths
+
+This button will export all paths to internally loaded beatmap as [point definitions](https://heck.aeroluna.dev/animation/tracks-and-points/?h=pointdef#point-definitions)
