@@ -10,7 +10,11 @@ You need to select and load a map to be able to export and edit paths data (see 
 
 Keyframes paths uses Blender's key animation system.
 
-## Creating keyframe path data
+## Keyframes path panel
+
+![image](https://github.com/user-attachments/assets/ebd74885-d24c-4d4e-a8e6-c014c60440c2)
+
+## TL;DR - Creating keyframe path data
 
 To create keyframe path data:
 - Select an object
