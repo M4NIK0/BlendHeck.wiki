@@ -61,6 +61,14 @@ Curve/Custom are made for specific and non-keyframe paths like Bézier curves, i
 
 ![curve](https://github.com/user-attachments/assets/e8f970c6-1979-45ec-8a36-e3f9e5f7d4ff)
 
+## Note
+
+When exporting a Curve/Custom path, all properties names will be slightly changed taking the name you defined and a suffix:
+
+- \<name\>_pos: Position of your object
+- \<name\>_rot: Rotation of your object
+- \<name\>_scale: Scale of your object
+
 ## Curve/Custom path panel
 
 ![image](https://github.com/user-attachments/assets/7109a225-d5ce-4aed-b41b-6bd970fa5fb3)
@@ -84,3 +92,7 @@ Amount of samples between start and end frame (avoid setting this value too high
 ### Start/End Frame
 
 Range of frames from which samples are exported.
+
+## TL;DR - Creating Curve/Custom path data
+
+![curvetldr](https://github.com/user-attachments/assets/e8887f5d-ee04-42c1-9163-c29abd8b4396)
