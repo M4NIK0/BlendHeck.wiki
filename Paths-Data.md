@@ -4,4 +4,21 @@ This is the main feature of this add-on, creating [point definitions](https://he
 
 # Prerequisites
 
-You need to select and load a map to be able to export and edit paths data (see [Panels page](Panels#Map File) at )
+You need to select and load a map to be able to export and edit paths data (see [Panels page](Panels#Map%20File)).
+
+# Keyframes
+
+Keyframes paths uses Blender's key animation system.
+
+## Creating keyframe path data
+
+To create keyframe path data:
+- Select an object
+- Add path data to the object via the Vivify panel
+- Edit frame range (necessary to get the right keyframes)
+
+![keyframe set example](https://github.com/user-attachments/assets/553e0f04-1448-4ee0-930d-ec0f37dc040e)
+
+# Custom/Curves
+
+Custom path docs.
