@@ -16,6 +16,7 @@ To create keyframe path data:
 - Select an object
 - Add path data to the object via the Vivify panel
 - Set path type to "Keyframes"
+- Select the property you want to export as a path
 - Edit frame range (necessary to get the right keyframes)
 
 ![keyframe set example](https://github.com/user-attachments/assets/553e0f04-1448-4ee0-930d-ec0f37dc040e)
