@@ -12,12 +12,23 @@ Keyframes paths uses Blender's key animation system.
 
 ## Keyframes path panel
 
-| Image | Image information |
-| --- + --- |
-| ![image](https://github.com/user-attachments/assets/7bdc02bd-0b92-4159-b578-b6dd43007a48) | - Path Type 
-| | - Something else |
-+--+--+
+![image](https://github.com/user-attachments/assets/7bdc02bd-0b92-4159-b578-b6dd43007a48)
 
+### Path type
+
+Set the path type (currently Keyframes if you are reading this)
+
+### Export
+
+Enabled by default, disable it if you don't want to export the given path to the beatmap.
+
+### Property
+
+Target property from which getting keyframes from (you can select Position, Rotation or Scale)
+
+### Start/End Frame
+
+Range of frames to get keyframes and map them for export.
 
 ## TL;DR - Creating keyframe path data
 
