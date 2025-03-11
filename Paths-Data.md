@@ -6,13 +6,17 @@ This is the main feature of this add-on, creating [point definitions](https://he
 
 You need to select and load a map to be able to export and edit paths data (see [Panels page](Panels#Map%20File)).
 
-# Notes
+# Note
 
 You can create multiple paths data per object to export multiple properties or separated paths.
 
 # Keyframes
 
 Keyframes paths uses Blender's key animation system.
+
+## Note
+
+To export multiple properties with keyframes, you simply can add multiple paths data and select your target properties. 
 
 If you don't know how to use keyframes on Blender, see this [video](https://www.youtube.com/watch?v=8gi9lUYMRcI).
 
