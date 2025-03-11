@@ -4,4 +4,4 @@ This is the main feature of this add-on, creating [point definitions](https://he
 
 # Prerequisites
 
-You need to select and load a map to be able to export and edit paths data, see [Panels page](Panels#Map%20File)
+You need to select and load a map to be able to export and edit paths data (see [Panels page](Panels#Map File) at )
