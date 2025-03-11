@@ -49,4 +49,6 @@ To create keyframe path data:
 
 # Custom/Curves
 
-Custom path docs.
+Custom/Curves are made for specific and non-keyframe paths like Bézier curves:
+
+![curve](https://github.com/user-attachments/assets/04428f99-aed2-4150-890a-a486d0f8ac3e)
