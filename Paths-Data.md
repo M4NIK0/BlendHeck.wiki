@@ -95,4 +95,11 @@ Range of frames from which samples are exported.
 
 ## TL;DR - Creating Curve/Custom path data
 
+- Select an object
+- Add path data to the object via the Vivify panel
+- Set path type to "Curve/Custom" (if not default for some reason)
+- Enable/Disable properties you want or not to export
+- Set your frames range
+- Set your steps amount
+
 ![curvetldr](https://github.com/user-attachments/assets/e8887f5d-ee04-42c1-9163-c29abd8b4396)
