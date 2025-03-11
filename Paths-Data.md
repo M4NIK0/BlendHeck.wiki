@@ -30,6 +30,10 @@ Target property from which getting keyframes from (you can select Position, Rota
 
 Range of frames to get keyframes and map them for export.
 
+### Remove Path Data
+
+Removes current path data from the object.
+
 ## TL;DR - Creating keyframe path data
 
 To create keyframe path data:
