@@ -21,6 +21,25 @@ This button will add a path data to all selected objects, defaulting their value
 
 ## Export Selected/All Paths
 
-This button will export all paths to internally loaded beatmap as [point definitions](https://heck.aeroluna.dev/animation/tracks-and-points/?h=pointdef#point-definitions) (it **does not save** the data to the map, so consider saving yourself)
+This button will export your defined paths to the internally loaded beatmap as [point definitions](https://heck.aeroluna.dev/animation/tracks-and-points/?h=pointdef#point-definitions) (it **does not save** the data to the map, so consider saving yourself)
 
-## Export Selec
+## Map File
+
+This is where you put/select you beatmap file (ExpertStandard.dat for example)
+
+## Load Map File
+
+Loads the selected map, replacing any already loaded beatmap internally. (Refresh your map data if you also work with Chromapper for example)
+
+## Save Map Data
+
+Saves the loaded beatmap inside the selected file. (JSON format for BeatSaber, in one line, consider using VSCode with some formatter to check your data)
+
+## Save Map Data With Blend File [EXPERIMENTAL]
+
+
+Disabled by default, enable this if you want to automatically save the beatmap data to the file when you save your Blender scene.
+
+## Convert To Unity Coordinates
+
+Enabled by default, disabling this will result in future exports to export raw data from Blender coordinates system, keep it enabled if you need something simple to work with.
