@@ -10,7 +10,7 @@ You need to select and load a map to be able to export and edit paths data (see 
 
 Keyframes paths uses Blender's key animation system.
 
-If you don't know how to use keyframes on Blender, see this [video](https://www.youtube.com/watch?v=8gi9lUYMRcI)
+If you don't know how to use keyframes on Blender, see this [video](https://www.youtube.com/watch?v=8gi9lUYMRcI).
 
 ## Keyframes path panel
 
